@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "judul": "Komputer Desktop",
+    "kategori": "Komputer",
+    "kodeAlat": "KOM-001",
+    "jumlah": 20,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "2",
+    "judul": "Monitor LED",
+    "kategori": "Komputer",
+    "kodeAlat": "KOM-002",
+    "jumlah": 20,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "3",
+    "judul": "Keyboard",
+    "kategori": "Komputer",
+    "kodeAlat": "PER-001",
+    "jumlah": 20,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "4",
+    "judul": "Mouse",
+    "kategori": "Komputer",
+    "kodeAlat": "PER-002",
+    "jumlah": 20,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "5",
+    "judul": "Laptop",
+    "kategori": "Komputer",
+    "kodeAlat": "KOM-003",
+    "jumlah": 5,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "6",
+    "judul": "Printer",
+    "kategori": "Komputer",
+    "kodeAlat": "OUT-001",
+    "jumlah": 2,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "7",
+    "judul": "Proyektor",
+    "kategori": "Elektronika",
+    "kodeAlat": "OUT-002",
+    "jumlah": 2,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "8",
+    "judul": "Router",
+    "kategori": "Jaringan",
+    "kodeAlat": "JAR-001",
+    "jumlah": 3,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "9",
+    "judul": "Switch Jaringan",
+    "kategori": "Jaringan",
+    "kodeAlat": "JAR-002",
+    "jumlah": 5,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "10",
+    "judul": "Access Point",
+    "kategori": "Jaringan",
+    "kodeAlat": "JAR-003",
+    "jumlah": 3,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "11",
+    "judul": "Kabel UTP",
+    "kategori": "Jaringan",
+    "kodeAlat": "JAR-004",
+    "jumlah": 50,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "12",
+    "judul": "Tang Crimping",
+    "kategori": "Jaringan",
+    "kodeAlat": "ALJ-001",
+    "jumlah": 10,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "13",
+    "judul": "LAN Tester",
+    "kategori": "Alat Ukur",
+    "kodeAlat": "ALJ-002",
+    "jumlah": 5,
+    "kondisi": "Baik"
+  },
+  {
+    "id": "14",
+    "judul": "UPS",
+    "kategori": "Elektronika",
+    "kodeAlat": "PEN-001",
+    "jumlah": 10,
+    "kondisi": "Perlu Servis"
+  },
+  {
+    "id": "15",
+    "judul": "Obeng Set",
+    "kategori": "Elektronika",
+    "kodeAlat": "ALB-001",
+    "jumlah": 5,
+    "kondisi": "Baik"
+  }
+]
