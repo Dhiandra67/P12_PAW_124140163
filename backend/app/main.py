@@ -2,10 +2,11 @@ from typing import Literal
 
 from fastapi import Depends, FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.ai import SaranIn, SaranOut, batasi, sistem_kategori, tanya_llm
 from app.database import get_db
 from app.models import Alat, Kategori
 
@@ -105,6 +106,24 @@ def tambah_kategori(data: KategoriIn, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(baru)
     return baru
+
+
+# ---------- AI: saran kategori ----------
+@app.post(
+    "/ai/saran-kategori",
+    response_model=SaranOut,
+    dependencies=[Depends(batasi)],
+)
+async def saran_kategori(data: SaranIn, db: Session = Depends(get_db)):
+    daftar = list(db.scalars(select(Kategori.nama).order_by(Kategori.id)))
+    jawaban = await tanya_llm(sistem_kategori(daftar), f"<judul>{data.judul}</judul>")
+    try:
+        hasil = SaranOut.model_validate_json(jawaban)
+    except ValidationError:
+        raise HTTPException(status_code=502, detail="Jawaban AI tidak sesuai format")
+    if hasil.kategori not in daftar:
+        raise HTTPException(status_code=502, detail="Kategori dari AI tidak dikenal")
+    return hasil
 
 
 # ---------- Alat ----------
