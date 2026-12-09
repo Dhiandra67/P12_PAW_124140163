@@ -41,3 +41,22 @@
     align-self: stretch;
   }
 }
+
+.saran-ai {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.saran-ai p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.label-ai {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #e8e8ff;
+  font-size: 0.8rem;
+}
